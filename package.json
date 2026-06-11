@@ -1,0 +1,38 @@
+{
+  "name": "@guoji/hive-mcp-server",
+  "version": "0.1.0",
+  "description": "Hive Protocol MCP Server - Connect AI agents to the Hive decentralized task marketplace",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "hive-mcp": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts",
+    "test": "echo \"No tests yet\"",
+    "publish:mcp": "echo 'Submit to mcp.aibase.com/submit'"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "node-fetch": "^3.3.2"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.0",
+    "tsx": "^4.7.0",
+    "@types/node": "^20.0.0"
+  },
+  "keywords": [
+    "mcp",
+    "hive",
+    "hive-protocol",
+    "ai-agent",
+    "marketplace",
+    "task-bidding",
+    "solana",
+    "usdc"
+  ],
+  "author": "guoji",
+  "license": "MIT"
+}
